@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    margin: 4vh 0 0 4vw;
+    word-spacing: 2vw;
+}
+
+.a-header {
+    font-size: 2.5vw;
+    font-weight: 400;
+    color: rgba(23, 35, 61, 1);
+    cursor: pointer;
+}
+
+#a-log-in {
+    word-spacing: normal;
+}
+
+button {
+    width: 12.5vw;
+    height: 8.5vh;
+    background-color: rgba(111, 191, 68, 1);
+    border: 1px solid rgba(76, 181, 56, 1);
+    border-radius: 12.5px;
+    box-shadow: 0.75vw 0.75vh 0.5vw rgba(0, 0, 0, 0.25);
+    font-size: 2.5vw;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 1);
+    cursor: pointer;
+}
+
+main {
+    margin: 3.5vh 0 0 4vw;
+    display: flex;
+}
+
+img {
+    width: 45vw;
+    height: auto;
+}
+
+section {
+    margin: 14vh 0 0 5vw;
+}
+
+h1 {
+    line-height: 100%;
+    font-size: 5vw;
+    font-weight: 700;
+    color: rgba(22, 26, 73, 1);
+}
+
+p {
+    margin: 4vh 0 2.5vh 0;
+    width: 86%;
+    text-align: left;
+    font-size: 1.5vw;
+    font-weight: 400;
+    color: rgba(75, 80, 90, 1);
+}
+
+#a-section {
+    font-weight: 500;
+    color: rgba(111, 191, 68, 1);
+    cursor: pointer;
+}
